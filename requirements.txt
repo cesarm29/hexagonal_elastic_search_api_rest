@@ -1,0 +1,10 @@
+fastapi
+uvicorn[standard]
+elasticsearch>=8.0.0
+fastapi-jwt-auth
+bcrypt
+pydantic[email]
+pytest
+pytest-asyncio
+httpx
+
